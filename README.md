@@ -1,4 +1,4 @@
-Sistema de Produtos Documentado
+##Sistema de Produtos Documentado
 
 Projeto desenvolvido em Node.js utilizando o padrão arquitetural MVC (Model-View-Controller), com foco na aplicação de boas práticas de organização de código e documentação interna utilizando JSDoc.
 
